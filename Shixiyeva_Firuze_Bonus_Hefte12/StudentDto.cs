@@ -1,0 +1,10 @@
+﻿
+namespace Shixiyeva_Firuze_Bonus_Hefte12
+{
+    public class StudentDto
+    {
+        public string Name { get; set; }
+        public string Age { get; set; }
+        public string Email { get; set; }
+    }
+}
